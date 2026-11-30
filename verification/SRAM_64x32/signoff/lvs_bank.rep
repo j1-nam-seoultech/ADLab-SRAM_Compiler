@@ -1,0 +1,326 @@
+
+
+
+                  ##################################################
+                  ##                                              ##
+                  ##         C A L I B R E    S Y S T E M         ##
+                  ##                                              ##
+                  ##             L V S   R E P O R T              ##
+                  ##                                              ##
+                  ##################################################
+
+
+
+REPORT FILE NAME:         lvs.rep
+LAYOUT NAME:              layout.spi ('SRAM_64x32')
+SOURCE NAME:              /home/ADLab_Simulator/app/examples/final/sram_compiler/output/SRAM_64x32/netlist/SRAM_64x32.cdl ('SRAM_64x32')
+RULE FILE:                /home/ADLab_Simulator/app/examples/final/sram_compiler/output/SRAM_64x32/reports/bank/calibre_lvs/header.cal
+RULE FILE TITLE:          0.5um Analog CMOS 2P3M 5V NSPL PROCESS
+CREATION TIME:            Mon Nov 30 19:31:30 2026
+CURRENT DIRECTORY:        /home/ADLab_Simulator/app/examples/final/sram_compiler/output/SRAM_64x32/reports/bank/calibre_lvs
+USER NAME:                jexone
+CALIBRE VERSION:          v2019.4_36.18    Mon Dec 2 17:25:28 PST 2019
+
+
+
+                               OVERALL COMPARISON RESULTS
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+  Warning:  Ambiguity points were found and resolved arbitrarily.
+
+
+**************************************************************************************************************
+                                      CELL  SUMMARY
+**************************************************************************************************************
+
+  Result         Layout                        Source
+  -----------    -----------                   --------------
+  CORRECT        SRAM_64x32                    SRAM_64x32
+
+
+
+**************************************************************************************************************
+                                      LVS PARAMETERS
+**************************************************************************************************************
+
+
+o LVS Setup:
+
+   // LVS COMPONENT TYPE PROPERTY
+   // LVS COMPONENT SUBTYPE PROPERTY
+   // LVS PIN NAME PROPERTY
+   LVS POWER NAME                         "VDD"
+   LVS GROUND NAME                        "VSS"
+   LVS CELL SUPPLY                        NO
+   LVS RECOGNIZE GATES                    ALL
+   LVS IGNORE PORTS                       NO
+   LVS CHECK PORT NAMES                   YES
+   LVS IGNORE TRIVIAL NAMED PORTS         NO
+   LVS BUILTIN DEVICE PIN SWAP            YES
+   LVS ALL CAPACITOR PINS SWAPPABLE       YES
+   LVS DISCARD PINS BY DEVICE             NO
+   LVS SOFT SUBSTRATE PINS                NO
+   LVS INJECT LOGIC                       YES
+   LVS EXPAND UNBALANCED CELLS            YES
+   LVS FLATTEN INSIDE CELL                NO
+   LVS EXPAND SEED PROMOTIONS             NO
+   LVS PRESERVE PARAMETERIZED CELLS       NO
+   LVS GLOBALS ARE PORTS                  YES
+   LVS REVERSE WL                         NO
+   LVS SPICE PREFER PINS                  YES
+   LVS SPICE SLASH IS SPACE               YES
+   LVS SPICE ALLOW FLOATING PINS          YES
+   // LVS SPICE ALLOW INLINE PARAMETERS     
+   LVS SPICE ALLOW UNQUOTED STRINGS       NO
+   LVS SPICE CONDITIONAL LDD              NO
+   LVS SPICE CULL PRIMITIVE SUBCIRCUITS   NO
+   // LVS SPICE EXCLUDE CELL SOURCE
+   // LVS SPICE EXCLUDE CELL LAYOUT
+   LVS SPICE IMPLIED MOS AREA             NO
+   // LVS SPICE MULTIPLIER NAME
+   LVS SPICE OVERRIDE GLOBALS             NO
+   LVS SPICE REDEFINE PARAM               NO
+   LVS SPICE REPLICATE DEVICES            NO
+   LVS SPICE SCALE X PARAMETERS           NO
+   LVS SPICE STRICT WL                    NO
+   // LVS SPICE OPTION
+   LVS STRICT SUBTYPES                    NO
+   LVS EXACT SUBTYPES                     NO
+   LAYOUT CASE                            NO
+   SOURCE CASE                            NO
+   LVS COMPARE CASE                       NO
+   LVS DOWNCASE DEVICE                    NO
+   LVS REPORT MAXIMUM                     1000
+   LVS PROPERTY RESOLUTION MAXIMUM        65536
+   // LVS SIGNATURE MAXIMUM
+   LVS FILTER UNUSED OPTION               AB RC RE RG
+   LVS REPORT OPTION                      A B C D S V
+   LVS REPORT UNITS                       YES
+   // LVS NON USER NAME PORT
+   // LVS NON USER NAME NET
+   // LVS NON USER NAME INSTANCE
+   // LVS IGNORE DEVICE PIN
+   // LVS PREFER NETS FILTER SOURCE
+   // LVS PREFER NETS FILTER LAYOUT
+   LVS PREFER PORT NETS                   NO
+
+   // Reduction
+
+   LVS REDUCE SERIES MOS                  YES
+   LVS REDUCE PARALLEL MOS                YES
+   LVS REDUCE SEMI SERIES MOS             NO
+   LVS REDUCE SPLIT GATES                 YES
+   LVS REDUCE PARALLEL BIPOLAR            YES
+   LVS REDUCE SERIES CAPACITORS           NO
+   LVS REDUCE PARALLEL CAPACITORS         NO
+   LVS REDUCE SERIES RESISTORS            YES
+   LVS REDUCE PARALLEL RESISTORS          YES
+   LVS REDUCE PARALLEL DIODES             NO
+   LVS REDUCTION PRIORITY                 PARALLEL
+   
+   LVS SHORT EQUIVALENT NODES             NO
+
+   // Trace Property
+
+   TRACE PROPERTY  mn(nmos4)  l l 0
+   TRACE PROPERTY  mn(nmos4)  w w 0
+   TRACE PROPERTY  mp(pmos4)  l l 0
+   TRACE PROPERTY  mp(pmos4)  w w 0
+   TRACE PROPERTY  r(p2res)  l l 0
+   TRACE PROPERTY  r(p2res)  w w 0
+   TRACE PROPERTY  r(p2hres)  l l 0
+   TRACE PROPERTY  r(p2hres)  w w 0
+   TRACE PROPERTY  c(pipcap)  l l 0
+   TRACE PROPERTY  c(pipcap)  w w 0
+   TRACE PROPERTY  q(pnpbjt)  a a 0
+   TRACE PROPERTY  q(npnbjt)  a a 0
+   TRACE PROPERTY  d(pdiode)  w w 0
+   TRACE PROPERTY  d(pdiode)  l l 0
+   TRACE PROPERTY  d(ndiode)  w w 0
+   TRACE PROPERTY  d(ndiode)  l l 0
+
+
+
+                   CELL COMPARISON RESULTS ( TOP LEVEL )
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+  Warning:  Ambiguity points were found and resolved arbitrarily.
+
+LAYOUT CELL NAME:         SRAM_64x32
+SOURCE CELL NAME:         SRAM_64x32
+
+--------------------------------------------------------------------------------------------------------------
+
+INITIAL NUMBERS OF OBJECTS
+--------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Ports:             32        32
+
+ Nets:            5283      5235    *
+
+ Instances:       9441      9356    *    MN (4 pins)
+                  5365      5280    *    MP (4 pins)
+                ------    ------
+ Total Inst:     14806     14636
+
+
+NUMBERS OF OBJECTS AFTER TRANSFORMATION
+---------------------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Ports:             32        32
+
+ Nets:             547       547
+
+ Instances:        106       106         MN (4 pins)
+                   213       213         MP (4 pins)
+                     2         2         SPDW_2_1 (4 pins)
+                    16        16         SMN2 (4 pins)
+                     1         1         _bitcorev (4 pins)
+                     1         1         _bitrow63v (67 pins)
+                    32        32         _bitrow64v (68 pins)
+                   120       120         _invv (4 pins)
+                     2         2         _invx12v (4 pins)
+                    65        65         _invx2v (4 pins)
+                     1         1         _invx4v (4 pins)
+                     2         2         _invx6v (4 pins)
+                    15        15         _nand2v (5 pins)
+                    12        12         _nand3v (6 pins)
+                    71        71         _nor2v (5 pins)
+                     8         8         _nor3v (6 pins)
+                    16        16         _pup2v (4 pins)
+                   118       118         _smn2v (4 pins)
+                   104       104         _sup2v (4 pins)
+                ------    ------
+ Total Inst:       905       905
+
+
+       * = Number of objects in layout different from number in source.
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+                  Matched    Matched    Unmatched    Unmatched    Component
+                   Layout     Source       Layout       Source    Type
+                  -------    -------    ---------    ---------    ---------
+   Ports:              32         32            0            0
+
+   Nets:              547        547            0            0
+
+   Instances:         106        106            0            0    MN(NMOS4)
+                      213        213            0            0    MP(PMOS4)
+                        2          2            0            0    SPDW_2_1
+                       16         16            0            0    SMN2
+                        1          1            0            0    _bitcorev
+                        1          1            0            0    _bitrow63v
+                       32         32            0            0    _bitrow64v
+                      120        120            0            0    _invv
+                        2          2            0            0    _invx12v
+                       65         65            0            0    _invx2v
+                        1          1            0            0    _invx4v
+                        2          2            0            0    _invx6v
+                       15         15            0            0    _nand2v
+                       12         12            0            0    _nand3v
+                       71         71            0            0    _nor2v
+                        8          8            0            0    _nor3v
+                       16         16            0            0    _pup2v
+                      118        118            0            0    _smn2v
+                      104        104            0            0    _sup2v
+                  -------    -------    ---------    ---------
+   Total Inst:        905        905            0            0
+
+
+o Statistics:
+
+   32 isolated layout nets were deleted.
+
+   450 layout mos transistors were reduced to 191.  16 connecting nets were deleted.
+     227 mos transistors were deleted by parallel reduction.
+     32 mos transistors and 16 connecting nets were deleted by split-gate reduction.
+   178 source mos transistors were reduced to 89.
+     89 mos transistors were deleted by parallel reduction.
+
+   31 nets were matched arbitrarily.
+
+
+o Initial Correspondence Points:
+
+   Ports:        VDD VSS ADDR1 CLK RESET_N WEB RX3 OEB DQ3 RX2 RX4 DQ1 DQ2 DQ5 ADDR3 ADDR0 ADDR2
+                 ADDR4 ADDR5 ADDR6 ADDR7 CSB RX0 RX1 RX5 RX6 RX7 DQ0 DQ4 DQ6 DQ7 IO_OE
+
+
+o Ambiguity Resolution Points:
+
+      (Each one of the following objects belongs to a group of indistinguishable objects.
+       The listed objects were matched arbitrarily by the Ambiguity Resolution feature of LVS.
+       Arbitrary matching may be prevented by assigning names to these objects or to adjacent nets).
+
+       Layout                                                    Source
+       ------                                                    ------
+
+                                     Nets
+                                     ----
+
+       X99/3                                                     Xcap0/n5
+       X98/3                                                     Xcap1/n5
+       X97/3                                                     Xcap2/n5
+       X96/3                                                     Xcap3/n5
+       X95/3                                                     Xcap4/n5
+       X94/3                                                     Xcap5/n5
+       X93/3                                                     Xcap6/n5
+       X92/3                                                     Xcap7/n5
+       X91/3                                                     Xcap8/n5
+       X90/3                                                     Xcap9/n5
+       X89/3                                                     Xcap10/n5
+       X88/3                                                     Xcap11/n5
+       X87/3                                                     Xcap12/n5
+       X86/3                                                     Xcap13/n5
+       X85/3                                                     Xcap14/n5
+       X84/3                                                     Xcap15/n5
+       X83/3                                                     Xcap16/n5
+       X82/3                                                     Xcap17/n5
+       X81/3                                                     Xcap18/n5
+       X80/3                                                     Xcap19/n5
+       X79/3                                                     Xcap20/n5
+       X78/3                                                     Xcap21/n5
+       X77/3                                                     Xcap22/n5
+       X76/3                                                     Xcap23/n5
+       X75/3                                                     Xcap24/n5
+       X74/3                                                     Xcap25/n5
+       X73/3                                                     Xcap26/n5
+       X72/3                                                     Xcap27/n5
+       X71/3                                                     Xcap28/n5
+       X70/3                                                     Xcap29/n5
+       X69/3                                                     Xcap30/n5
+
+
+
+**************************************************************************************************************
+                                         SUMMARY
+**************************************************************************************************************
+
+Total CPU Time:      0 sec
+Total Elapsed Time:  0 sec

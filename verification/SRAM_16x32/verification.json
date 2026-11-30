@@ -1,0 +1,108 @@
+{
+ "name": "SRAM_16x32",
+ "size": {
+  "rows": 16,
+  "columns": 32,
+  "name": "SRAM_16x32",
+  "bits": 512,
+  "words": 64,
+  "word_bits": 8,
+  "mux": "4:1",
+  "address_bits": 6,
+  "row_groups": 2,
+  "address_map": {
+   "column": "A1:A0",
+   "row_index": "A4:A2",
+   "row_group": "A5"
+  },
+  "baseline": false
+ },
+ "sims": {
+  "rtl": {
+   "writes": 388,
+   "reads": 396,
+   "errors": 0,
+   "passed": true
+  },
+  "gate": {
+   "writes": 388,
+   "reads": 396,
+   "errors": 0,
+   "passed": true
+  },
+  "timing_model": {
+   "writes": 388,
+   "reads": 396,
+   "errors": 0,
+   "passed": true
+  }
+ },
+ "signoff": {
+  "drc_bank": {
+   "rule_checks": 209,
+   "results": 0,
+   "failing_rules": [],
+   "clean": true
+  },
+  "antenna_bank": {
+   "rule_checks": 12,
+   "results": 0,
+   "failing_rules": [],
+   "clean": true
+  },
+  "lvs_bank": {
+   "status": "CORRECT",
+   "clean": true
+  },
+  "native_drc_bank": {
+   "engine": "ADLab native SVRF (ETRI DRC deck)",
+   "violations": 0,
+   "by_rule": {},
+   "complete": true,
+   "coverage_gaps": [],
+   "rules": 209,
+   "shapes": 85238,
+   "runtime_s": 176.0
+  },
+  "native_lvs_bank": {
+   "engine": "KLayout LayoutVsSchematic (ETRI device recognition)",
+   "status": "MATCH",
+   "layout_devices": 1708,
+   "source_devices": 1708,
+   "layout_nets": 503,
+   "source_nets": 503,
+   "wl_name_hints": 16,
+   "bitcells": [
+    527,
+    527
+   ],
+   "series_stacks": [
+    312,
+    296
+   ],
+   "split_gates_merged": [
+    16,
+    0
+   ],
+   "runtime_s": 2.9,
+   "negative_control": {
+    "removed": "MM4",
+    "status": "MISMATCH",
+    "passed": true,
+    "note": "a TIMEOUT means the comparer kept searching: not a MATCH, so the error was not hidden",
+    "runtime_s": 3.0
+   }
+  }
+ },
+ "macro_um": [
+  991.0,
+  472.6
+ ],
+ "views_check": {
+  "lef_vs_lib": [],
+  "lef_vs_ports": [],
+  "verilog_ports": true,
+  "opensta_read": true,
+  "lef_pins_without_gds_label": 0
+ }
+}

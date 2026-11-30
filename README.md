@@ -1,0 +1,37 @@
+# ADLab SRAM Compiler
+
+SRAM macro compiler for the ETRI 0.5 um 2P3M 5 V CMOS process (AD Lab, SeoulTech).
+It generates 8-bit-word SRAM hard blocks in twelve fixed sizes: 8, 16, 32, 64 rows x
+8, 16, 32 columns (no column mux, 2:1 or 4:1), built from a verified 256 x 8 SRAM bank.
+
+## Download
+
+**Windows 10/11 (64-bit):** download `ADLab_SRAM_Compiler_<version>_windows_exe.zip` from
+**[Releases](https://github.com/j1-nam-seoultech/ADLab-SRAM_Compiler/releases)**, unzip, and run
+`ADLab_SRAM_Compiler.exe`. Nothing else to install.
+
+Windows 사용자는 Releases에서 `..._windows_exe.zip`을 받아 풀고 `ADLab_SRAM_Compiler.exe`를 실행하세요.
+
+## What it produces
+
+For every compile: timing libraries (`.lib`, ss/tt/ff), `.lef`, a Verilog model with
+`specify` timing, the final `.gds`, `.cdl`/`.spi` netlists, structured RTL and testbench,
+DRC/LVS reports, a layout snapshot with pin positions, a section block diagram and
+structure slides (viewable in the window).
+
+Without Calibre the compiler signs off with its native checks: ADLab's evaluation of the
+ETRI DRC deck and KLayout LVS, with a negative control (antenna needs Calibre).
+
+## Verification
+
+[verification/README.md](verification/README.md): all twelve sizes — ETRI Calibre DRC 0,
+antenna 0, LVS CORRECT; native DRC 0, native LVS MATCH, negative control MISMATCH;
+RTL / gate-level / timing-model testbenches 0 errors. Checked on a Windows PC with the
+executable.
+
+## License and source
+
+The executable is distributed under GPL-3.0 ([LICENSE](LICENSE)). It contains the
+application's Python source files, and third-party components listed in
+[THIRD_PARTY.md](THIRD_PARTY.md). Source code of the application is available on request
+from AD Lab, SeoulTech (https://ad-lab-seoultech.jexone-nam.chatgpt.site).

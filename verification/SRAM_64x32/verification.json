@@ -1,0 +1,127 @@
+{
+ "name": "SRAM_64x32",
+ "size": {
+  "rows": 64,
+  "columns": 32,
+  "name": "SRAM_64x32",
+  "bits": 2048,
+  "words": 256,
+  "word_bits": 8,
+  "mux": "4:1",
+  "address_bits": 8,
+  "row_groups": 8,
+  "address_map": {
+   "column": "A1:A0",
+   "row_index": "A4:A2",
+   "row_group": "A7:A5"
+  },
+  "baseline": true
+ },
+ "sims": {
+  "rtl": {
+   "writes": 964,
+   "reads": 972,
+   "errors": 0,
+   "passed": true
+  },
+  "gate": {
+   "writes": 964,
+   "reads": 972,
+   "errors": 0,
+   "passed": true
+  },
+  "timing_model": {
+   "writes": 964,
+   "reads": 972,
+   "errors": 0,
+   "passed": true
+  }
+ },
+ "signoff": {
+  "drc_bank": {
+   "rule_checks": 209,
+   "results": 0,
+   "failing_rules": [],
+   "clean": true
+  },
+  "antenna_bank": {
+   "rule_checks": 12,
+   "results": 0,
+   "failing_rules": [],
+   "clean": true
+  },
+  "lvs_bank": {
+   "status": "CORRECT",
+   "clean": true
+  },
+  "drc_chip": {
+   "rule_checks": 209,
+   "results": 0,
+   "failing_rules": [],
+   "clean": true,
+   "returncode": 0
+  },
+  "antenna_chip": {
+   "rule_checks": 12,
+   "results": 0,
+   "failing_rules": [],
+   "clean": true,
+   "returncode": 0
+  },
+  "lvs_chip": {
+   "status": "CORRECT",
+   "clean": true,
+   "returncode": 0
+  },
+  "native_drc_bank": {
+   "engine": "ADLab native SVRF (ETRI DRC deck)",
+   "violations": 0,
+   "by_rule": {},
+   "complete": true,
+   "coverage_gaps": [],
+   "rules": 209,
+   "shapes": 259333,
+   "runtime_s": 387.3
+  },
+  "native_lvs_bank": {
+   "engine": "KLayout LayoutVsSchematic (ETRI device recognition)",
+   "status": "MATCH",
+   "layout_devices": 3628,
+   "source_devices": 3628,
+   "layout_nets": 649,
+   "source_nets": 649,
+   "wl_name_hints": 64,
+   "bitcells": [
+    2111,
+    2111
+   ],
+   "series_stacks": [
+    360,
+    344
+   ],
+   "split_gates_merged": [
+    16,
+    0
+   ],
+   "runtime_s": 4.6,
+   "negative_control": {
+    "removed": "MM4",
+    "status": "MISMATCH",
+    "passed": true,
+    "note": "a TIMEOUT means the comparer kept searching: not a MATCH, so the error was not hidden",
+    "runtime_s": 6.5
+   }
+  }
+ },
+ "macro_um": [
+  991.0,
+  991.0
+ ],
+ "views_check": {
+  "lef_vs_lib": [],
+  "lef_vs_ports": [],
+  "verilog_ports": true,
+  "opensta_read": true,
+  "lef_pins_without_gds_label": 0
+ }
+}

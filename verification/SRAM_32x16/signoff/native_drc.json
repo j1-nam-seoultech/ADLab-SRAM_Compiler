@@ -1,0 +1,10 @@
+{
+ "engine": "ADLab native SVRF (ETRI DRC deck)",
+ "violations": 0,
+ "by_rule": {},
+ "complete": true,
+ "coverage_gaps": [],
+ "rules": 209,
+ "shapes": 94706,
+ "runtime_s": 204.2
+}

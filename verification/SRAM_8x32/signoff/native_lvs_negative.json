@@ -1,0 +1,22 @@
+{
+ "engine": "KLayout LayoutVsSchematic (ETRI device recognition)",
+ "status": "MISMATCH",
+ "layout_devices": 1388,
+ "source_devices": 1385,
+ "layout_nets": 478,
+ "source_nets": 478,
+ "wl_name_hints": 8,
+ "bitcells": [
+  263,
+  263
+ ],
+ "series_stacks": [
+  304,
+  288
+ ],
+ "split_gates_merged": [
+  16,
+  0
+ ],
+ "runtime_s": 2.1
+}
