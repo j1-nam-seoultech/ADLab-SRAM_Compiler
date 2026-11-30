@@ -12,6 +12,17 @@ It generates 8-bit-word SRAM hard blocks in twelve fixed sizes: 8, 16, 32, 64 ro
 
 Windows 사용자는 Releases에서 `..._windows_exe.zip`을 받아 풀고 `ADLab_SRAM_Compiler.exe`를 실행하세요.
 
+## Screenshots
+
+Pick a size, press **Compile**; the window shows the result of that size.
+
+| | |
+|---|---|
+| ![Layout tab](docs/screenshots/layout.png) | ![Section block diagram tab](docs/screenshots/sections.png) |
+| **Layout** — routed macro with pin positions | **Section block diagram** — numbered sections on the layout |
+| ![Slides tab](docs/screenshots/slides.png) | ![Results tab](docs/screenshots/results.png) |
+| **Slides** — structure slides of the size, paged in the window (Enlarge for full screen) | **Results** — sign-off, testbenches, timing per corner and the block package |
+
 ## What it produces
 
 For every compile: timing libraries (`.lib`, ss/tt/ff), `.lef`, a Verilog model with
