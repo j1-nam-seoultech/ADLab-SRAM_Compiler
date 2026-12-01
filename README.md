@@ -25,7 +25,8 @@ Linux 사용자는 `..._linux_exe.tar.gz`를 풀고 `./ADLab_SRAM_Compiler`를 �
 
 ## User manual
 
-**[ADLab SRAM Compiler User Manual (PDF)](docs/ADLab_SRAM_Compiler_User_Manual_0.2.0.pdf)** —
+**[User Manual (English, PDF)](docs/ADLab_SRAM_Compiler_User_Manual_0.2.0.pdf)** ·
+**[사용 설명서 (한국어, PDF)](docs/ADLab_SRAM_Compiler_User_Manual_0.2.0_ko.pdf)** —
 installation on Windows and Linux, the window, worked examples (compile in the window, the
 command line, using the macro in a design: ports, timing, .lib / .lef / .gds / .cdl),
 verification results and troubleshooting. Also attached to the release.
