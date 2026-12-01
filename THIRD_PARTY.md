@@ -1,4 +1,4 @@
-# Third-party components in the Windows executable
+# Third-party components in the Windows and Linux executables
 
 | Component | License | Source |
 |---|---|---|
@@ -15,3 +15,6 @@
 | Tcl/Tk | Tcl/Tk license (BSD-style) | https://www.tcl.tk |
 
 The executable also contains material of the ETRI 0.5 um PDK used to build and check the macros.
+
+The Linux executable additionally bundles shared libraries of its build system (CentOS 7) that the Python
+modules need, such as libffi, OpenSSL, libgfortran and FreeType (their own licenses).

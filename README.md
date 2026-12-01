@@ -10,7 +10,25 @@ It generates 8-bit-word SRAM hard blocks in twelve fixed sizes: 8, 16, 32, 64 ro
 **[Releases](https://github.com/j1-nam-seoultech/ADLab-SRAM_Compiler/releases)**, unzip, and run
 `ADLab_SRAM_Compiler.exe`. Nothing else to install.
 
+**Linux (x86-64, glibc 2.17 or newer, e.g. CentOS 7 and later):** download
+`ADLab_SRAM_Compiler_<version>_linux_exe.tar.gz`, then
+
+```bash
+tar xzf ADLab_SRAM_Compiler_0.2.0_linux_exe.tar.gz
+cd ADLab_SRAM_Compiler
+./ADLab_SRAM_Compiler            # window (needs an X display)
+./ADLab_SRAM_Compiler compile 16x8   # command line
+```
+
 Windows 사용자는 Releases에서 `..._windows_exe.zip`을 받아 풀고 `ADLab_SRAM_Compiler.exe`를 실행하세요.
+Linux 사용자는 `..._linux_exe.tar.gz`를 풀고 `./ADLab_SRAM_Compiler`를 실행하세요. 설치할 것은 없습니다.
+
+## User manual
+
+**[ADLab SRAM Compiler User Manual (PDF)](docs/ADLab_SRAM_Compiler_User_Manual_0.2.0.pdf)** —
+installation on Windows and Linux, the window, worked examples (compile in the window, the
+command line, using the macro in a design: ports, timing, .lib / .lef / .gds / .cdl),
+verification results and troubleshooting. Also attached to the release.
 
 ## Screenshots
 
@@ -38,7 +56,7 @@ ETRI DRC deck and KLayout LVS, with a negative control (antenna needs Calibre).
 [verification/README.md](verification/README.md): all twelve sizes — ETRI Calibre DRC 0,
 antenna 0, LVS CORRECT; native DRC 0, native LVS MATCH, negative control MISMATCH;
 RTL / gate-level / timing-model testbenches 0 errors. Checked on a Windows PC with the
-executable.
+executable and with the Linux executable in an empty folder (no Calibre, no simulator).
 
 ## License and source
 
